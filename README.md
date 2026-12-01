@@ -2,7 +2,7 @@
 
 Plants vs. Zombies: Game of the Year Edition for the browser and desktop.
 
-[Play online](https://fionviber.github.io/WebPVZ/) · [Download](https://github.com/FionViber/WebPVZ/releases/latest)
+[Play online](https://webpvz-12z.pages.dev/) · [Download](https://github.com/FionViber/WebPVZ/releases/latest)
 
 ## Browser
 
